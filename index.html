@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة إدارة 5 تلفونات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>📱 لوحة إدارة 5 تلفونات</h1>
+</header>
+
+<div class="container">
+
+<div class="box">
+<h2>الأجهزة</h2>
+<div id="devices"></div>
+</div>
+
+<div class="box">
+<h2>✉️ إرسال رسالة جماعية</h2>
+<textarea id="message" placeholder="اكتب الرسالة هنا"></textarea>
+<button onclick="sendMessage()">إرسال</button>
+<p id="status"></p>
+</div>
+
+<div class="box">
+<h2>📺 بث الشاشة</h2>
+<button onclick="startShare()">بدء بث الشاشة</button>
+<button onclick="stopShare()">إيقاف البث</button>
+<video id="preview" autoplay muted playsinline></video>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
